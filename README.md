@@ -1,5 +1,5 @@
-# Booatta • Privacy e assistenza
+# Booatta iOS • Privacy e assistenza
 
-Bozza privata per Booatta iOS. `index.html` contiene l’informativa in italiano e inglese, adattata dall’informativa iOS di Lanna. `booatta-icon.png` è l’icona scelta per Booatta. GitHub Pages non è configurato.
+Questo repository contiene solo l’informativa di Booatta iOS in italiano e inglese e l’icona usata sulla pagina. Non contiene l’app, i suoi sorgenti o dati degli utenti.
 
-Prima di pubblicare: verificare i testi sulla build iOS definitiva (posizione, immagini satellitari, ricerca esterna, profilo, Conto Condiviso e assistenza), sostituire l’indirizzo quando Marcello comunica quello nuovo e togliere il contrassegno di bozza/noindex. Aggiornare App Store Connect solo dopo aver verificato il nuovo URL pubblico.
+[Informativa privacy](https://marcellogambicchia-apps.github.io/Booatta-privacy/)
