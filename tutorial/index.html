@@ -3,35 +3,36 @@
 <title>Video tutorial · Booatta</title><link rel="icon" href="../booatta-icon.png">
 <meta name="description" content="Primi passi in Booatta: movimenti, Dashboard, widget, mappa, P.I.A., importazione e backup.">
 <style>
-:root{color-scheme:light dark;--bg:#fff8ee;--fg:#241b14;--soft:#665448;--panel:#fff;--line:#e6d9cd;--accent:#a44208}
-@media(prefers-color-scheme:dark){:root{--bg:#1b1511;--fg:#fff5e9;--soft:#ddc5b4;--panel:#2b211b;--line:#5e4d3e;--accent:#ffb477}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.5 system-ui,sans-serif}
-main{width:min(57rem,100%);margin:auto;padding:clamp(1.25rem,4vw,3rem)}header{margin-bottom:1.75rem}
-.brand{font-weight:750;color:var(--accent);margin:0 0 .4rem}h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.05;letter-spacing:-.045em;margin:0 0 .6rem}p{margin:.5rem 0;color:var(--soft)}
-.layout{display:grid;grid-template-columns:minmax(0,21rem) minmax(0,1fr);gap:clamp(1rem,5vw,3rem);align-items:start}
-video{display:block;width:100%;aspect-ratio:9/16;background:#211812;border-radius:1rem}
-h2{font-size:1.25rem;margin:0 0 .65rem}ol{list-style:none;padding:0;margin:0;border:1px solid var(--line);border-radius:1rem;background:var(--panel)} li+li{border-top:1px solid var(--line)}
-li a{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:44px;padding:.65rem .85rem;color:var(--fg);text-decoration:none}
-li a:hover,li a[aria-current="true"]{color:var(--accent);text-decoration:underline}time{font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}a{color:var(--accent)}a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.download{display:inline-block;margin-top:.85rem}
-@media(max-width:41rem){.layout{grid-template-columns:1fr}video{width:min(100%,21rem);margin-inline:auto}}
-.trailers{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--line)}
-.trailer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,12rem));gap:clamp(.65rem,3vw,1.15rem);margin-top:.9rem}
-.trailer-grid article{min-width:0}.trailer-grid h3{margin:.5rem 0 0;font-size:1rem}
-.trailer-media{position:relative;aspect-ratio:9/16;border-radius:1rem;background:#211812}
-.trailer-media video{width:100%;height:100%;margin:0}
-.trailer-cover{position:absolute;inset:0;display:grid;place-items:center;border-radius:inherit;color:#fff;text-decoration:none}
-.trailer-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
-.trailer-cover span{z-index:1;display:grid;place-items:center;width:2.8rem;height:2.8rem;border:1px solid #fff9;border-radius:50%;background:#241b14d9;font-size:1rem;transition:background .16s ease}
-.trailer-cover:hover span{background:#a44208}
-.trailer-cover[hidden]{display:none}
-.trailer-duration{margin:0;color:var(--soft);font-size:.875rem}
+:root{color-scheme:light dark;--bg:#fff8ee;--fg:#2a1b10;--soft:#684c3d;--panel:#fffdf9;--line:#ead7c5;--accent:#923907;--hero:#ffe7c6;--glow:#ffd89f;--shadow:0 12px 30px #602a1114;--cover:#241710}
+@media(prefers-color-scheme:dark){:root{--bg:#1b1410;--fg:#fff4e5;--soft:#e0c3ab;--panel:#281c15;--line:#543c2b;--accent:#ffbc80;--hero:#382316;--glow:#56301a;--shadow:0 12px 30px #0005;--cover:#120e0c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.53 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{width:min(65rem,100%);margin:auto;padding:clamp(1rem,4vw,3rem)}p{margin:.5rem 0;color:var(--soft)}a{color:var(--accent);text-underline-offset:.2em}a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero{margin-bottom:clamp(1.5rem,5vw,3rem);padding:clamp(1.25rem,5vw,3rem);border:1px solid var(--line);border-radius:1.55rem;background:radial-gradient(ellipse at 100% 0%,var(--glow),transparent 66%),var(--hero)}
+.brand{display:flex;align-items:center;gap:.45rem;color:var(--fg);line-height:1;width:max-content;max-width:100%;margin:0}
+.brand-icon{width:clamp(2rem,4.2vw,2.9rem);height:auto;border-radius:.65rem;display:block}
+.booatta-wordmark{display:inline-flex;align-items:baseline;white-space:nowrap;font-size:clamp(1.8rem,5vw,2.8rem);font-weight:780;letter-spacing:-.034em}
+.booatta-coin{width:.68em;height:.68em;align-self:center;flex:none;margin:.045em .015em 0;overflow:visible}
+.hero .tagline{margin:.55rem 0 0;font-size:.95rem;font-weight:600}
+h1{font-size:clamp(2.1rem,6.4vw,4.25rem);line-height:1.06;letter-spacing:-.04em;margin:clamp(1.45rem,5vw,2.7rem) 0 .6rem;text-wrap:balance}
+.hero-meta{margin:0}.hero-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.15rem}.hero-actions a{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .95rem;border:1px solid var(--accent);border-radius:999px;font-weight:680;text-decoration:none}.hero-actions a:hover{text-decoration:underline}.hero-actions .main-link{background:var(--accent);color:var(--bg)}
+.layout{display:grid;grid-template-columns:minmax(0,19rem) minmax(0,1fr);gap:clamp(1.35rem,4.6vw,3.8rem);align-items:start;scroll-margin-top:1.25rem}
+video{display:block;width:100%;aspect-ratio:9/16;background:var(--cover);border-radius:1.1rem}
+#video{box-shadow:var(--shadow);border:1px solid var(--line)}
+h2{font-size:clamp(1.25rem,3vw,1.65rem);letter-spacing:-.025em;margin:0 0 .75rem;line-height:1.2}
+.chapter-list{min-width:0}.chapter-list ol{list-style:none;padding:0;margin:0;border:1px solid var(--line);border-radius:1rem;background:var(--panel)}.chapter-list li+li{border-top:1px solid var(--line)}
+.chapter-list li a{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:46px;padding:.65rem .95rem;color:var(--fg);text-decoration:none}.chapter-list li a:hover,.chapter-list li a[aria-current="true"]{color:var(--accent);text-decoration:underline}.chapter-list a[aria-current="true"]{background:var(--hero);border-radius:.45rem}.chapter-list time{font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}.download{display:inline-block;margin-top:.85rem}
+.trailers{margin-top:clamp(2rem,6vw,4rem);padding-top:1.5rem;border-top:1px solid var(--line);scroll-margin-top:1.25rem}
+.trailer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,13.4rem));gap:clamp(.65rem,3vw,1.35rem);margin-top:1rem}
+.trailer-grid article{min-width:0}.trailer-grid h3{margin:.55rem 0 0;font-size:1rem}.trailer-duration{margin:0;color:var(--soft);font-size:.875rem}
+.trailer-media{position:relative;aspect-ratio:9/16;border-radius:1.1rem;background:var(--cover);box-shadow:var(--shadow)}.trailer-media video{width:100%;height:100%;margin:0}
+.trailer-cover{position:absolute;inset:0;display:grid;place-items:center;border-radius:inherit;color:#fff;text-decoration:none}.trailer-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}.trailer-cover span{z-index:1;display:grid;place-items:center;width:2.9rem;height:2.9rem;border:1px solid #fff9;border-radius:50%;background:#241b14e6;font-size:1rem;transition:background .16s ease}.trailer-cover:hover span{background:#923907}.trailer-cover[hidden]{display:none}
+@media(max-width:41rem){.layout{grid-template-columns:1fr}#video{width:min(100%,18rem);margin-inline:auto}}
 @media(prefers-reduced-motion:reduce){.trailer-cover span{transition:none}}
 </style></head>
-<body><main><header><p class="brand">Booatta · Il tuo bilancio in chiaro</p><h1>Primi passi con Booatta</h1><p>Video tutorial su iPhone · 3 min 12 s · Sottotitoli in italiano</p></header>
-<div class="layout"><video id="video" controls playsinline preload="metadata" aria-label="Video tutorial di Booatta">
+<body><main><header class="hero"><p class="brand"><img class="brand-icon" src="../booatta-icon.png" alt="" width="46" height="46"><span class="booatta-wordmark" role="img" aria-label="Booatta">B<svg class="booatta-coin" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10.9" fill="#f1ad32" stroke="#9a5911" stroke-width="1.4"/><circle cx="12" cy="11.7" r="8.2" fill="#ffd56e" stroke="#fff0af"/><path d="M12 5.9l1.73 3.56 3.94.57-2.85 2.77.67 3.91L12 14.86l-3.49 1.85.67-3.91-2.85-2.77 3.94-.57z" fill="#a76314"/></svg><svg class="booatta-coin" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10.9" fill="#f1ad32" stroke="#9a5911" stroke-width="1.4"/><circle cx="12" cy="11.7" r="8.2" fill="#ffd56e" stroke="#fff0af"/><path d="M12 5.9l1.73 3.56 3.94.57-2.85 2.77.67 3.91L12 14.86l-3.49 1.85.67-3.91-2.85-2.77 3.94-.57z" fill="#a76314"/></svg>atta</span></p><p class="tagline">Il tuo bilancio in chiaro</p><h1>Primi passi con Booatta</h1><p>Video tutorial su iPhone · 3 min 12 s · Sottotitoli in italiano</p><nav class="hero-actions" aria-label="Video della pagina"><a class="main-link" href="#tutorial">Video tutorial</a><a href="#trailer">Trailer e Story</a></nav></header>
+<div class="layout" id="tutorial"><video id="video" poster="video-guida-booatta.jpg" controls playsinline preload="metadata" aria-label="Video tutorial di Booatta">
 <source src="booatta-guida.mp4" type="video/mp4"><track kind="captions" src="sottotitoli-it.vtt" srclang="it" label="Italiano">
 <a href="booatta-guida.mp4">Apri il video MP4</a></video>
-<nav aria-label="Capitoli"><h2>Vai a un capitolo</h2><ol><li><a href="booatta-guida.mp4#t=0.0" data-time="0.0"><span>Introduzione</span><time>0:00</time></a></li>
+<nav class="chapter-list" aria-label="Capitoli"><h2>Vai a un capitolo</h2><ol><li><a href="booatta-guida.mp4#t=0.0" data-time="0.0"><span>Introduzione</span><time>0:00</time></a></li>
 <li><a href="booatta-guida.mp4#t=7.917" data-time="7.917"><span>1. Registra e ritrova una spesa</span><time>0:08</time></a></li>
 <li><a href="booatta-guida.mp4#t=49.25" data-time="49.25"><span>2. Leggi e personalizza la Dashboard</span><time>0:49</time></a></li>
 <li><a href="booatta-guida.mp4#t=78.5" data-time="78.5"><span>3. Crea un widget con formula</span><time>1:19</time></a></li>
