@@ -1,0 +1,130 @@
+WEBVTT
+
+1
+00:00:00.680 --> 00:00:07.415
+Da dove si comincia con Buàtta? Facciamo insieme una spesa, poi ti faccio vedere come cucirti la Dashboard addosso.
+
+2
+00:00:08.357 --> 00:00:10.892
+Partiamo da qui. In basso, apri Movimenti.
+
+3
+00:00:11.857 --> 00:00:17.912
+Stiamo registrando una spesa, quindi scegli Uscita. Per uno stipendio o un rimborso, sceglieresti Entrata.
+
+4
+00:00:18.898 --> 00:00:21.775
+Adesso tocca il più. Ecco la scheda da compilare.
+
+5
+00:00:22.732 --> 00:00:27.763
+Prima controlla la data. Poi scegli una categoria: per il supermercato, va bene Alimentari.
+
+6
+00:00:28.690 --> 00:00:35.788
+Metti una descrizione che riconoscerai a colpo d’occhio. Io scrivo Spesa al supermercato: ventiquattro euro e ottanta.
+
+7
+00:00:36.732 --> 00:00:39.331
+Tutto giusto? Allora tocca Salva Uscita.
+
+8
+00:00:40.315 --> 00:00:45.368
+Eccola qui, in cima all’elenco. Se un giorno non la trovi, cercala per nome o per importo.
+
+9
+00:00:46.315 --> 00:00:48.509
+Adesso torniamo alla Dashboard.
+
+10
+00:00:49.690 --> 00:00:54.764
+Qui vedi dove sono andati i soldi. Tocca una fetta del grafico per leggerne il valore.
+
+11
+00:00:55.690 --> 00:00:59.420
+La Dashboard non è fissa. Tieni premuta una scheda, proprio qui.
+
+12
+00:01:00.357 --> 00:01:04.535
+Se sollevi il dito, compare la matita. Toccala per modificare la scheda.
+
+13
+00:01:05.523 --> 00:01:08.635
+Qui puoi cambiarne il nome, la dimensione o l’aspetto.
+
+14
+00:01:09.565 --> 00:01:13.039
+Se invece vuoi cambiare l’ordine, tieni premuto e trascina.
+
+15
+00:01:13.982 --> 00:01:17.989
+Lascia la scheda dove vuoi tenerla. Eccola, adesso è dall’altra parte.
+
+16
+00:01:18.940 --> 00:01:22.649
+Non trovi il numero che ti serve? Scorri fino a Crea widget.
+
+17
+00:01:23.607 --> 00:01:27.593
+Puoi partire da un dato semplice, oppure attivare Formula widget.
+
+18
+00:01:28.565 --> 00:01:37.838
+Proviamo una formula con più passaggi. A è la spesa per alimentari, B quella per carburante. Divido A per la somma delle due, moltiplico per cento e arrotondo.
+
+19
+00:01:38.773 --> 00:01:46.130
+Così vedo, a colpo d’occhio, quanto pesano gli alimentari rispetto a queste due categorie. Controlla l’anteprima e, se va bene, salva.
+
+20
+00:01:47.107 --> 00:01:51.071
+E se vuoi sapere dove hai speso? In Opzioni, apri Mappa Movimenti.
+
+21
+00:01:52.023 --> 00:01:58.335
+Qui ritrovi le spese che hanno una posizione. Il numero sul gruppo indica quanti movimenti ci sono in quell’area.
+
+22
+00:01:59.315 --> 00:02:04.517
+Tocca un gruppo per avvicinarti alla zona. Puoi anche cercare una città dalla barra in alto.
+
+23
+00:02:05.440 --> 00:02:09.106
+Per una domanda al volo, apri Pìa. Puoi scriverle come parli.
+
+24
+00:02:10.023 --> 00:02:13.305
+Per esempio: quanto ho speso a dicembre duemila ventisei?
+
+25
+00:02:14.273 --> 00:02:19.539
+Ed ecco il totale. Infine, vediamo come portare dentro i documenti e proteggere l’archivio.
+
+26
+00:02:20.523 --> 00:02:23.507
+Vai in Opzioni e apri Importa ed Esporta dati.
+
+27
+00:02:24.482 --> 00:02:27.421
+Per caricare un documento, scegli Importa dati.
+
+28
+00:02:28.398 --> 00:02:35.776
+Tocca Acquisisci file. Puoi scegliere un PDF, un Excel o un CSV. Prima di confermare, dai un’occhiata a quello che Buàtta ha letto.
+
+29
+00:02:36.732 --> 00:02:42.296
+Un backup è un’altra cosa: è una copia del tuo archivio. Per farne uno, entra in Backup e archivio.
+
+30
+00:02:43.273 --> 00:02:52.358
+Scegli Crea backup cifrato. Ti chiede una password di almeno dodici caratteri, da scrivere due volte. Poi scegli Salva su File e tieni da parte la password.
+
+31
+00:02:53.273 --> 00:03:02.977
+Se ti serve recuperare la copia, tocca Ripristina backup cifrato. Scegli il file e inserisci la sua password. Conferma solo se vuoi sostituire l’archivio che hai adesso.
+
+32
+00:03:04.138 --> 00:03:08.316
+Ecco fatto. Inizia da una spesa e tieni sempre una copia dei tuoi dati.
+
